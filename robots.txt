@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://divoratechlab.github.io/sitemap.xml
+
+# Block common bot traps
+Disallow: /cgi-bin/
+Disallow: /tmp/
